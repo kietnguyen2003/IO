@@ -1,0 +1,46 @@
+{
+  "mode": "coefficients",
+  "meta": {
+    "dataset_id": "report_3_3",
+    "period": "bai_toan_he_so",
+    "unit": "don_vi_gia_tri_tien_te_thong_nhat",
+    "price_basis": "gia_co_dinh",
+    "source": "Bao cao mau.pdf - muc 3.3"
+  },
+  "sectors": [
+    {
+      "id": "N1",
+      "name": "Ngành 1"
+    },
+    {
+      "id": "N2",
+      "name": "Ngành 2"
+    },
+    {
+      "id": "N3",
+      "name": "Ngành 3"
+    }
+  ],
+  "A": [
+    [
+      0.2,
+      0.3,
+      0.2
+    ],
+    [
+      0.4,
+      0.1,
+      0.2
+    ],
+    [
+      0.1,
+      0.3,
+      0.2
+    ]
+  ],
+  "B0": [
+    8,
+    6,
+    9
+  ]
+}

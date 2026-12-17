@@ -1,0 +1,108 @@
+{
+  "mode": "io_table",
+  "meta": {
+    "dataset_id": "report_3_1",
+    "period": "ky_co_so",
+    "unit": "don_vi_gia_tri_tien_te_thong_nhat",
+    "price_basis": "gia_co_dinh_trong_ky_phan_tich",
+    "source": "Bao cao mau.pdf - Bang 3.1"
+  },
+  "sectors": [
+    {
+      "id": "N1",
+      "name": "Ngành 1"
+    },
+    {
+      "id": "N2",
+      "name": "Ngành 2"
+    },
+    {
+      "id": "N3",
+      "name": "Ngành 3"
+    }
+  ],
+  "Z": [
+    [
+      20,
+      20,
+      10
+    ],
+    [
+      20,
+      30,
+      20
+    ],
+    [
+      30,
+      20,
+      20
+    ]
+  ],
+  "X0": [
+    200,
+    200,
+    100
+  ],
+  "B0": [
+    150,
+    130,
+    30
+  ],
+  "costs": {
+    "kind": "detailed",
+    "imports": [
+      10,
+      20,
+      0
+    ],
+    "wages": [
+      20,
+      15,
+      20
+    ],
+    "depreciation": [
+      10,
+      15,
+      10
+    ],
+    "taxes": [
+      10,
+      10,
+      10
+    ],
+    "profits": [
+      80,
+      70,
+      10
+    ]
+  },
+  "F0": [
+    [
+      75,
+      50,
+      25
+    ],
+    [
+      60,
+      40,
+      30
+    ],
+    [
+      15,
+      10,
+      5
+    ]
+  ],
+  "scenarios": [
+    {
+      "id": "plan_3_2",
+      "name": "Kỳ kế hoạch 3.2",
+      "demand_mode": "B1",
+      "B1": [
+        180,
+        150,
+        50
+      ]
+    }
+  ]
+}

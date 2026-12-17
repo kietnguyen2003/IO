@@ -1,0 +1,121 @@
+{
+  "mode": "io_table",
+  "meta": {
+    "dataset_id": "vietnam_1989_6sectors",
+    "period": "1989",
+    "unit": "ty_dong_VND_1989",
+    "price_basis": "gia_san_xuat_1989",
+    "source": "Bao cao mau.pdf - Bang 4.1, so lieu lich su, khong dai dien hien tai"
+  },
+  "sectors": [
+    {
+      "id": "CN",
+      "name": "Công nghiệp"
+    },
+    {
+      "id": "NLN",
+      "name": "Nông, lâm nghiệp"
+    },
+    {
+      "id": "XDCB",
+      "name": "Xây dựng cơ bản"
+    },
+    {
+      "id": "TN_VT",
+      "name": "Thương nghiệp, vận tải (phân loại lịch sử)"
+    },
+    {
+      "id": "GT_BD",
+      "name": "Giao thông, bưu điện"
+    },
+    {
+      "id": "DV",
+      "name": "Dịch vụ"
+    }
+  ],
+  "Z": [
+    [
+      6036,
+      1635,
+      1184,
+      566,
+      491,
+      1434
+    ],
+    [
+      939,
+      2949,
+      26,
+      83,
+      4,
+      69
+    ],
+    [
+      62,
+      22,
+      2,
+      43,
+      1,
+      85
+    ],
+    [
+      301,
+      78,
+      53,
+      21,
+      95,
+      62
+    ],
+    [
+      151,
+      57,
+      86,
+      23,
+      8,
+      73
+    ],
+    [
+      333,
+      75,
+      58,
+      311,
+      17,
+      656
+    ]
+  ],
+  "X0": [
+    21971,
+    14837,
+    2292,
+    4050,
+    1227,
+    7586
+  ],
+  "B0": [
+    10625,
+    10767,
+    2077,
+    3440,
+    829,
+    6136
+  ],
+  "costs": {
+    "kind": "aggregate",
+    "imports": [
+      9337,
+      208,
+      0,
+      0,
+      8,
+      14
+    ],
+    "value_added": [
+      4812,
+      9813,
+      883,
+      3003,
+      603,
+      5193
+    ]
+  }
+}
